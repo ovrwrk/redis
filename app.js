@@ -8,12 +8,12 @@
   const priceIcons = [['app','catalog','order-test','staff'],['app','e-commerce','payment','staff','notification','analytics'],['app','loyalty','segmentation','staff','scenarios','analytics-extended'],['app','api','projects','staff','extended-roles','analytics-extended']];
   const media = window.matchMedia('(min-width: 769px) and (hover: hover) and (pointer: fine)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const tags = (items, accent = false) => items.map(item => `<span class="tag${accent ? ' accent' : ''}">${esc(item)}</span>`).join('');
+  const tags = (items, accent = false) => items.map(item => window.RedisUI.badge(item, accent ? "blue" : "primary-ghost")).join('');
   const image = (src, alt, width, height, classes = '') => `<img src="${esc(src)}" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async" class="${classes}">`;
 
   $('#route-steps').innerHTML = data.routes.map((step, i) => `<li class="route-step"><span class="step-number" aria-hidden="true">${i + 1}</span><h4>${esc(step.title)}</h4><p>${esc(step.description)}</p>${image(step.image, '', 300, 160)}</li>`).join('');
   $('#route-redis-image').src = data.routeRedis;
-  $('#feature-list').innerHTML = data.features.map((feature, i) => `<article class="feature-card" id="feature-${i + 1}"><div class="feature-copy"><h3>${esc(feature.title)}</h3><p>${esc(feature.description)}</p><div class="feature-actions"><button class="button button-light create-app" type="button">${esc(feature.cta)}</button><button class="text-button feature-more" type="button" data-feature="${i}">Подробнее</button></div></div><div class="feature-visual">${image(feature.image, feature.title + ' в MAX', 500, 400)}<div class="tags">${tags(feature.tags)}</div></div></article>`).join('');
+  $('#feature-list').innerHTML = data.features.map((feature, i) => `<article class="feature-card lift-card" id="feature-${i + 1}"><div class="feature-copy"><h3>${esc(feature.title)}</h3><p>${esc(feature.description)}</p><div class="feature-actions"><button class="button button-light create-app" type="button">${esc(feature.cta)}</button><button class="text-button feature-more" type="button" data-feature="${i}">Подробнее</button></div></div><div class="feature-visual">${image(feature.image, feature.title + ' в MAX', 500, 400)}<div class="tags">${tags(feature.tags)}</div></div></article>`).join('');
   $('#bento-grid').innerHTML = data.bento.map((panel, i) => `<article class="bento-card" id="panel-${i + 1}">${image(panel.image, 'Экран: ' + panel.title, 750, 450)}<div class="bento-copy"><h3>${esc(panel.title)}</h3><p>${esc(panel.description)}</p></div></article>`).join('');
   $('#integration-layout').style.setProperty('--scheme-image', `url('${data.integrationBg}')`);
   data.integrations.forEach(category => {
@@ -22,11 +22,11 @@
     $('#integration-layout').append(card);
   });
   $('#support-image').src = data.support;
-  $('#cases-carousel').innerHTML = data.cases.map((item, i) => `<article class="case-card" id="case-${i + 1}"><div class="case-copy"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="case-meta"><p>Шаблон</p><div class="tags">${tags([item.template], true)}</div><p>Технологии</p><div class="tags">${tags(item.tags)}</div></div><button class="button button-white case-open" type="button" data-case="${i}">Изучить опыт</button></div>${image(item.image, 'Приложение ' + item.title, 500, 400)}</article>`).join('');
+  $('#cases-carousel').innerHTML = data.cases.map((item, i) => `<article class="case-card lift-card" id="case-${i + 1}"><div class="case-copy"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="case-meta"><p>Шаблон</p><div class="tags">${tags([item.template], true)}</div><p>Технологии</p><div class="tags">${tags(item.tags)}</div></div><button class="button button-white case-open" type="button" data-case="${i}">Изучить опыт</button></div>${image(item.image, 'Приложение ' + item.title, 500, 400)}</article>`).join('');
   const money = number => new Intl.NumberFormat('ru-RU').format(number);
-  $('#price-grid').innerHTML = data.pricing.map((price, i) => `<article class="price-card${price.popular ? ' popular' : ''}" id="price-${i + 1}"><div class="price-head"><h3>${esc(price.title)}</h3><p>${esc(price.description)}</p>${price.popular ? '<span class="popular-label">популярный</span>' : ''}</div><ul class="price-features">${price.features.map((feature, j) => `<li>${icon(priceIcons[i][j])}${esc(feature)}</li>`).join('')}</ul><div class="price-footer"><div><span class="price-amount"><span data-price="${i}">${money(price.yearly)}</span> <small>₽/мес</small></span>${price.monthly ? `<span class="price-old" data-old-price="${i}">${money(price.monthly)}</span>` : ''}</div><button class="button button-white create-app" type="button">Выбрать</button></div></article>`).join('');
-  $('#faq-list').innerHTML = data.faq.map((item, i) => `<details class="faq-item" id="faq-${i + 1}"${i === 0 ? ' open' : ''}><summary>${esc(item.question)}<span class="faq-toggle" aria-hidden="true"><span class="when-closed">${icon("plus")}</span><span class="when-open">${icon("miinus")}</span></span></summary><p class="faq-answer">${esc(item.answer)}</p></details>`).join('');
-  $('#blog-carousel').innerHTML = data.posts.map((post, i) => `<button class="post-card" id="post-${i + 1}" type="button" data-post="${i}" aria-label="${esc(post.title)}">${image(post.image, '', 349, 349)}<span class="post-copy"><span class="post-title" role="heading" aria-level="3">${esc(post.title)}</span><span class="post-author">${image(post.avatar, '', 32, 32)}${esc(post.author)}</span><span class="post-stats"><span>${icon("eye")} ${esc(post.views)}</span><span>${icon("heart")} ${esc(post.likes)}</span><span>${icon("time")} ${esc(post.time)}</span></span><span class="post-date">${esc(post.date)} <span>${esc(post.category)}</span></span></span></button>`).join('');
+  $('#price-grid').innerHTML = data.pricing.map((price, i) => `<article class="price-card lift-card${price.popular ? ' popular' : ''}" id="price-${i + 1}"><div class="price-head"><h3>${esc(price.title)}</h3><p>${esc(price.description)}</p>${price.popular ? window.RedisUI.badge("популярный", "blue", "pill") : ''}</div><ul class="price-features">${price.features.map((feature, j) => `<li>${icon(priceIcons[i][j])}${esc(feature)}</li>`).join('')}</ul><div class="price-footer"><div><span class="price-amount"><span data-price="${i}">${money(price.yearly)}</span> <small>₽/мес</small></span>${price.monthly ? `<span class="price-old" data-old-price="${i}">${money(price.monthly)}</span>` : ''}</div><button class="button button-white create-app" type="button">Выбрать</button></div></article>`).join('');
+  $('#faq-list').innerHTML = data.faq.map((item, i) => `<details class="faq-item" id="faq-${i + 1}"${i === 0 ? ' open' : ''}><summary>${esc(item.question)}${window.RedisUI.disclosureButton(i + 1, i === 0)}</summary><p class="faq-answer" id="faq-answer-${i + 1}">${esc(item.answer)}</p></details>`).join('');
+  $('#blog-carousel').innerHTML = data.posts.map((post, i) => `<button class="post-card lift-card" id="post-${i + 1}" type="button" data-post="${i}" aria-label="${esc(post.title)}">${image(post.image, '', 349, 349)}<span class="post-copy"><span class="post-title" role="heading" aria-level="3">${esc(post.title)}</span><span class="post-author">${image(post.avatar, '', 32, 32)}${esc(post.author)}</span><span class="post-stats"><span>${icon("eye")} ${esc(post.views)}</span><span>${icon("heart")} ${esc(post.likes)}</span><span>${icon("time")} ${esc(post.time)}</span></span><span class="post-date">${esc(post.date)} <span>${esc(post.category)}</span></span></span></button>`).join('');
   $('.cta-section').style.setProperty('--cta-image', `url('${data.cta}')`);
 
   // Tabs retain the source prices, expressed per month for each payment period.
@@ -39,10 +39,16 @@
   }
   $('#billing-year').addEventListener('click', () => setBilling('year'));
   $('#billing-month').addEventListener('click', () => setBilling('month'));
-  $$('.faq-item').forEach(item => item.addEventListener('toggle', () => {
+  $$('.faq-item').forEach(item => {
+    const button = item.querySelector('[data-disclosure]');
+    button.addEventListener('click', event => { event.preventDefault(); event.stopPropagation(); item.open = !item.open; });
+    item.addEventListener('toggle', () => {
+    button.setAttribute('aria-expanded', String(item.open));
+    button.setAttribute('aria-label', item.open ? 'Свернуть ответ' : 'Развернуть ответ');
     if (!item.open) return;
     $$('.faq-item').forEach(other => { if (other !== item) other.open = false; });
-  }));
+    });
+  });
 
   // Each carousel is a native, touch-scrollable region. Controls share its state.
   const scrollers = ['bento-grid', 'cases-carousel', 'price-grid', 'blog-carousel'].map(id => document.getElementById(id));
@@ -203,49 +209,29 @@
   if ('requestIdleCallback' in window) requestIdleCallback(warmHero, { timeout: 1500 }); else setTimeout(warmHero, 400);
 
   const widget = $('#mascot-widget'), idleImage = $('#widget-idle'), hoverImage = $('#widget-hover');
-  const series = {
-    idle: Array.from({ length: 16 }, (_, i) => `assets/sequence/widget/idle/series=idle, frame=${String(i + 1).padStart(2, '0')}.png`),
-    look: Array.from({ length: 24 }, (_, i) => `assets/sequence/widget/look/series=2, frame=${String(i + 1).padStart(2, '0')}.png`),
-    hover: Array.from({ length: 9 }, (_, i) => `assets/sequence/widget/hover/series=hover, frame=${String(i + 1).padStart(2, '0')}.png`)
-  };
-  let widgetTimer = 0, widgetRaf = 0, nextIdle = 'idle', isHover = false;
-  function stopWidget() { clearTimeout(widgetTimer); cancelAnimationFrame(widgetRaf); widgetTimer = 0; widgetRaf = 0; }
-  function playFrames(frames, img, fps, done) {
-    const start = performance.now(); let last = -1;
-    const tick = now => {
-      const frame = Math.min(frames.length - 1, Math.floor((now - start) / (1000 / fps)));
-      if (frame !== last) { img.src = frames[frame]; last = frame; }
-      if (frame < frames.length - 1) widgetRaf = requestAnimationFrame(tick);
-      else { widgetRaf = 0; if (done) done(); }
-    };
-    widgetRaf = requestAnimationFrame(tick);
-  }
-  function scheduleIdle(delay = 5000) {
-    if (!media.matches || reducedMotion.matches || isHover || document.hidden) return;
-    widgetTimer = setTimeout(() => {
-      const key = nextIdle; nextIdle = key === 'idle' ? 'look' : 'idle';
-      playFrames(series[key], idleImage, 20, () => scheduleIdle(key === 'idle' ? 6500 : 7500));
-    }, delay);
-  }
-  function enterWidget() {
-    if (!media.matches || isHover) return;
-    isHover = true; stopWidget(); widget.classList.add('is-hover');
-    hoverImage.src = series.hover[0];
-    if (!reducedMotion.matches) playFrames(series.hover, hoverImage, 18);
-  }
-  function leaveWidget() {
-    if (widget.matches(':focus-within')) return;
-    isHover = false; stopWidget(); widget.classList.remove('is-hover'); idleImage.src = series.idle[0]; scheduleIdle(5000);
-  }
+  const series = window.RedisMotion.frames;
+  let widgetLoaded = false;
+  const widgetMotion = window.RedisMotion.createPlayer({
+    render(key, index) { (key === 'hover' ? hoverImage : idleImage).src = series[key][index]; },
+    state(key) { widget.dataset.motion = key; widget.classList.toggle('is-hover', key === 'hover'); }
+  });
+  const enterWidget = () => { if (media.matches && widgetLoaded) widgetMotion.hover(); };
+  const leaveWidget = () => { if (!widget.matches(':focus-within')) widgetMotion.leave(); };
   widget.addEventListener('pointerenter', enterWidget);
   widget.addEventListener('pointerleave', leaveWidget);
   widget.addEventListener('focusin', enterWidget);
-  widget.addEventListener('focusout', e => { if (!widget.contains(e.relatedTarget)) { isHover = false; stopWidget(); widget.classList.remove('is-hover'); idleImage.src = series.idle[0]; scheduleIdle(); } });
+  widget.addEventListener('focusout', event => { if (!widget.contains(event.relatedTarget)) widgetMotion.leave(); });
+  // Decode all original frames before starting the clock, so a slow network cannot skip a series.
+  Promise.all(Object.values(series).flat().map(url => new Promise((resolve, reject) => {
+    const img = preload(url);
+    const ready = () => img.decode ? img.decode().then(resolve, reject) : resolve();
+    if (img.complete && img.naturalWidth) ready(); else { img.addEventListener('load', ready, { once:true }); img.addEventListener('error', reject, { once:true }); }
+  }))).then(() => { widgetLoaded = true; updateMotion(); }).catch(() => { widget.dataset.motion = 'unavailable'; });
   function updateMotion() {
-    stopWidget(); cancelAnimationFrame(heroRaf); heroRaf = 0;
+    widgetMotion.stop(); cancelAnimationFrame(heroRaf); heroRaf = 0;
     if (!media.matches || reducedMotion.matches || document.hidden) {
-      isHover = false; widget.classList.remove('is-hover'); idleImage.src = series.idle[0]; heroElement.src = heroFrames[0]; heroPosition = heroTarget = shownHero = 0;
-    } else { Object.values(series).flat().forEach(preload); warmHero(); scheduleIdle(2500); }
+      widget.classList.remove('is-hover'); idleImage.src = series.idle[0]; heroElement.src = heroFrames[0]; heroPosition = heroTarget = shownHero = 0;
+    } else { warmHero(); if (widgetLoaded) { if (widget.matches(':hover, :focus-within')) widgetMotion.hover(); else widgetMotion.start(); } }
   }
   media.addEventListener('change', updateMotion); reducedMotion.addEventListener('change', updateMotion); document.addEventListener('visibilitychange', updateMotion);
   updateMotion();

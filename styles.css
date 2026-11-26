@@ -596,19 +596,8 @@ a,button,summary {
   object-fit:cover;
   max-width:none;
 }
-.feature-visual .tags {
-  position:absolute;
-  z-index:1;
-  left:var(--core-rem-1-5);
-  right:var(--core-rem-0-75);
-  bottom:var(--core-rem-1-5);
-}
-.feature-visual .tag {
-  font-size:var(--core-rem-0-875);
-  padding:6px;
-  background:color-mix(in srgb,var(--color-text-primary) 16%,transparent);
-  color:var(--color-text-white);
-}
+
+
 .panels-section {
   padding-top:var(--section-space);
 }
@@ -906,17 +895,7 @@ a,button,summary {
   background:var(--ink);
   color:var(--color-bg-0);
 }
-.popular-label {
-  position:absolute;
-  right:var(--core-rem-0-75);
-  top:var(--core-rem-1-25);
-  border-radius:var(--core-rem-0-875);
-  background:var(--color-blue-color);
-  color:var(--purple);
-  font-size:var(--core-rem-0-875);
-  padding:var(--core-rem-0-5) var(--core-rem-0-75);
-  line-height:1;
-}
+
 .price-features {
   list-style:none;
   padding:var(--core-rem-1-5) var(--core-rem-1);
@@ -1027,17 +1006,7 @@ a,button,summary {
 .faq-item summary::-webkit-details-marker {
   display:none;
 }
-.faq-toggle {
-  width:50px;
-  height:50px;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(var(--color-gs-200),var(--color-gs-300));
-  border-radius:var(--core-rem-0-5);
-  font-family:var(--base-body),sans-serif;
-  font-size:var(--core-rem-1-5);
-  flex-shrink:0;
-}
+
 .faq-item[open] {
   background:var(--soft);
 }
@@ -1533,10 +1502,7 @@ dialog::backdrop {
   .feature-copy h3 {
     font-size:44px;
   }
-  .popular-label {
-    font-size:var(--core-rem-0-75);
-    padding:6px var(--core-rem-0-5);
-  }
+
   .price-head {
     padding-inline:var(--core-rem-0-75);
   }
@@ -1560,10 +1526,7 @@ dialog::backdrop {
     width:var(--core-rem-2);
     height:var(--core-rem-2);
   }
-  .feature-visual .tags {
-    left:var(--core-rem-0-75);
-    bottom:var(--core-rem-0-75);
-  }
+
 }
 @media(max-width:1199px) {
   :root {
@@ -1656,13 +1619,8 @@ dialog::backdrop {
   .feature-actions .text-button {
     padding:var(--core-rem-0-75) 0;
   }
-  .feature-visual .tags {
-    left:var(--core-rem-0-75);
-    bottom:var(--core-rem-1);
-  }
-  .feature-visual .tag {
-    font-size:var(--core-rem-0-75);
-  }
+
+
   .bento-copy h3 {
     font-size:var(--core-rem-1-5);
   }
@@ -1724,12 +1682,7 @@ dialog::backdrop {
   .price-amount small {
     font-size:var(--core-rem-0-875);
   }
-  .popular-label {
-    right:var(--core-rem-0-5);
-    top:var(--core-rem-0-5);
-    font-size:10px;
-    padding:5px;
-  }
+
   .price-included {
     padding:var(--core-rem-1) var(--core-rem-0-75);
   }
@@ -2010,12 +1963,7 @@ dialog::backdrop {
     gap:var(--core-rem-0-25);
     padding:var(--core-rem-0-75);
   }
-  .popular-label {
-    font-size:var(--core-rem-0-75);
-    padding:6px var(--core-rem-0-5);
-    top:var(--core-rem-1-25);
-    right:var(--core-rem-0-75);
-  }
+
   .price-included {
     display:block;
     padding:var(--core-rem-1) 0;
@@ -2258,14 +2206,8 @@ dialog::backdrop {
   .feature-visual>img {
     object-fit:cover;
   }
-  .feature-visual .tags {
-    left:var(--core-rem-1);
-    right:var(--core-rem-1);
-    bottom:var(--core-rem-1);
-  }
-  .feature-visual .tag {
-    font-size:var(--core-rem-0-75);
-  }
+
+
   .bento-grid {
     display:flex;
     overflow:auto;
@@ -2441,10 +2383,7 @@ dialog::backdrop {
     padding:var(--core-rem-0-875) var(--core-rem-0-75);
     gap:var(--core-rem-0-75);
   }
-  .faq-toggle {
-    width:var(--core-rem-2-5);
-    height:var(--core-rem-2-5);
-  }
+
   .faq-answer {
     padding:var(--core-rem-0-875) var(--core-rem-0-75);
     font-size:var(--core-rem-1);

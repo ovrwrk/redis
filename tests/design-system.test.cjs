@@ -23,7 +23,7 @@ test('all exported tokens and each collection mode are present, with valid alias
 test('sprite includes every supplied SVG and every use resolves without duplicate IDs',()=>{
  const sprite=read('assets/icons/sprite.svg');const ids=[...sprite.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(new Set(ids).size,ids.length);
- assert.equal((sprite.match(/<symbol\b/g)||[]).length,43);
+ assert.equal((sprite.match(/<symbol\b/g)||[]).length,44);
  for(const m of (html+read('app.js')).matchAll(/href="#(icon-[a-z-]+)"/g))assert.ok(ids.includes(m[1]),m[1]);
  for(const m of sprite.matchAll(/url\(#([^\)]+)\)/g))assert.ok(ids.includes(m[1]),m[1]);
  assert.ok(sprite.includes('currentColor'));assert.ok(sprite.includes('linearGradient'));
@@ -34,6 +34,8 @@ test('header has page routes and accessible dropdowns without search or hamburge
  assert.equal((header.match(/class="nav-dropdown"/g)||[]).length,4);
  assert.ok(!/<a[^>]*href="#|search-open|menu-toggle|menu-icon/.test(header));
  assert.ok(header.includes('href="pricing.html"'));
+ assert.equal((header.match(/class="button button-dark login"/g)||[]).length,1);
+ assert.ok(!header.includes('nav-chevron'));
  assert.ok(read('components.css').includes('background:var(--color-black-3)'));
  assert.ok(read('components.css').includes('blur(calc(var(--core-bg-blur)/2))'));
  const routes=JSON.parse(read('routes.json'));
@@ -46,4 +48,15 @@ test('hover rules are restricted to desktop fine pointers and source active colo
  assert.ok(states.includes('.post-card:hover .post-title { color:var(--color-text-blue)'));
  assert.ok(states.includes('.button-dark:active'));assert.ok(states.includes('--color-primary-active-bg'));
  assert.ok(states.includes('--color-check-checked-bg'));
+});
+
+test('shared controls replace page-specific FAQ toggles and price labels',()=>{
+ const ui=require('../ui.js');
+ assert.ok(ui.badge('<популярный>','blue','pill').includes('&lt;популярный&gt;'));
+ assert.ok(ui.disclosureButton(3,true).includes('aria-controls="faq-answer-3"'));
+ assert.ok(ui.disclosureButton(3,true).includes('button-icon-only'));
+ assert.ok(!read('app.js').includes('popular-label'));
+ assert.ok(!read('app.js').includes('faq-toggle'));
+ assert.ok(html.includes('id="hero-create"'));assert.ok(html.includes('#icon-launch'));
+ assert.ok(read('components.css').includes('background:var(--control-gradient); opacity:0; transition:opacity .2s'));
 });
