@@ -10,6 +10,7 @@
     "cases.html",
     "contacts.html",
     "custom.html",
+    "documents.html",
     "features.html",
     "help.html",
     "integrations.html",
@@ -21,7 +22,9 @@
     "solutions.html",
     "solutions/beauty.html",
     "solutions/delivery.html",
+    "solutions/fitness.html",
     "solutions/medical.html",
-    "solutions/restaurant.html"
+    "solutions/restaurant.html",
+    "solutions/services.html"
   ]
 }

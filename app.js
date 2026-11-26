@@ -13,7 +13,7 @@
 
   $('#route-steps').innerHTML = data.routes.map((step, i) => `<li class="route-step"><span class="step-number" aria-hidden="true">${i + 1}</span><h4>${esc(step.title)}</h4><p>${esc(step.description)}</p>${image(step.image, '', 300, 160)}</li>`).join('');
   $('#route-redis-image').src = data.routeRedis;
-  $('#feature-list').innerHTML = data.features.map((feature, i) => `<article class="feature-card lift-card" id="feature-${i + 1}"><div class="feature-copy"><h3>${esc(feature.title)}</h3><p>${esc(feature.description)}</p><div class="feature-actions"><button class="button button-light create-app" type="button">${esc(feature.cta)}</button><button class="text-button feature-more" type="button" data-feature="${i}">Подробнее</button></div></div><div class="feature-visual">${image(feature.image, feature.title + ' в MAX', 500, 400)}<div class="tags">${tags(feature.tags)}</div></div></article>`).join('');
+  $('#feature-list').innerHTML = data.features.map((feature, i) => `<article class="feature-card lift-card" id="feature-${i + 1}"><div class="feature-copy"><h3>${esc(feature.title)}</h3><p>${esc(feature.description)}</p><div class="feature-actions"><button class="button button-light create-app" type="button">${esc(feature.cta)}</button><button class="button button-white feature-more" type="button" data-feature="${i}">Подробнее</button></div></div><div class="feature-visual">${image(feature.image, feature.title + ' в MAX', 500, 400)}<div class="tags">${tags(feature.tags)}</div></div></article>`).join('');
   $('#bento-grid').innerHTML = data.bento.map((panel, i) => `<article class="bento-card" id="panel-${i + 1}">${image(panel.image, 'Экран: ' + panel.title, 750, 450)}<div class="bento-copy"><h3>${esc(panel.title)}</h3><p>${esc(panel.description)}</p></div></article>`).join('');
   $('#integration-layout').style.setProperty('--scheme-image', `url('${data.integrationBg}')`);
   data.integrations.forEach(category => {
@@ -22,7 +22,7 @@
     $('#integration-layout').append(card);
   });
   $('#support-image').src = data.support;
-  $('#cases-carousel').innerHTML = data.cases.map((item, i) => `<article class="case-card lift-card" id="case-${i + 1}"><div class="case-copy"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="case-meta"><p>Шаблон</p><div class="tags">${tags([item.template], true)}</div><p>Технологии</p><div class="tags">${tags(item.tags)}</div></div><button class="button button-white case-open" type="button" data-case="${i}">Изучить опыт</button></div>${image(item.image, 'Приложение ' + item.title, 500, 400)}</article>`).join('');
+  $('#cases-carousel').innerHTML = data.cases.map((item, i) => `<article class="case-card lift-card" id="case-${i + 1}"><div class="case-copy"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="case-meta"><p>Шаблон</p><div class="tags">${window.RedisUI.badge(item.template, "secondary")}</div><p>Технологии</p><div class="tags">${item.tags.map(tag => window.RedisUI.badge(tag, "secondary")).join('')}</div></div><button class="button button-white case-open" type="button" data-case="${i}">Изучить опыт</button></div>${image(item.image, 'Приложение ' + item.title, 500, 400)}</article>`).join('');
   const money = number => new Intl.NumberFormat('ru-RU').format(number);
   $('#price-grid').innerHTML = data.pricing.map((price, i) => `<article class="price-card lift-card${price.popular ? ' popular' : ''}" id="price-${i + 1}"><div class="price-head"><h3>${esc(price.title)}</h3><p>${esc(price.description)}</p>${price.popular ? window.RedisUI.badge("популярный", "blue", "pill") : ''}</div><ul class="price-features">${price.features.map((feature, j) => `<li>${icon(priceIcons[i][j])}${esc(feature)}</li>`).join('')}</ul><div class="price-footer"><div><span class="price-amount"><span data-price="${i}">${money(price.yearly)}</span> <small>₽/мес</small></span>${price.monthly ? `<span class="price-old" data-old-price="${i}">${money(price.monthly)}</span>` : ''}</div><button class="button button-white create-app" type="button">Выбрать</button></div></article>`).join('');
   $('#faq-list').innerHTML = data.faq.map((item, i) => `<details class="faq-item" id="faq-${i + 1}"${i === 0 ? ' open' : ''}><summary>${esc(item.question)}${window.RedisUI.disclosureButton(i + 1, i === 0)}</summary><p class="faq-answer" id="faq-answer-${i + 1}">${esc(item.answer)}</p></details>`).join('');
@@ -32,7 +32,8 @@
   // Tabs retain the source prices, expressed per month for each payment period.
   function setBilling(period) {
     const yearly = period === 'year';
-    $('#billing-year').classList.toggle('active', yearly); $('#billing-month').classList.toggle('active', !yearly);
+    $('#billing-year').classList.toggle('button-dark', yearly); $('#billing-year').classList.toggle('button-ghost', !yearly);
+    $('#billing-month').classList.toggle('button-dark', !yearly); $('#billing-month').classList.toggle('button-ghost', yearly);
     $('#billing-year').setAttribute('aria-pressed', String(yearly)); $('#billing-month').setAttribute('aria-pressed', String(!yearly));
     $$('[data-price]').forEach(el => { const price = data.pricing[Number(el.dataset.price)]; el.textContent = money(yearly ? price.yearly : price.monthly); });
     $$('[data-old-price]').forEach(el => { el.hidden = !yearly; });
@@ -98,7 +99,7 @@
   function showFeature(i) { const item = data.features[i]; showContent(item.title, `${image(item.image, item.title, 500, 400, 'dialog-illustration')}<p class="dialog-intro">${esc(item.description)}</p><div class="tags">${tags(item.tags)}</div><div class="dialog-actions"><button class="button button-dark create-app" type="button">${esc(item.cta)}</button></div>`); }
   $$('.feature-more').forEach(button => button.addEventListener('click', () => showFeature(Number(button.dataset.feature))));
   $$('.case-open').forEach(button => button.addEventListener('click', () => {
-    const item = data.cases[Number(button.dataset.case)]; showContent(item.title, `${image(item.image, item.title, 500, 400, 'dialog-illustration')}<p class="dialog-intro">${esc(item.description)}</p><div class="tags">${tags([item.template], true)}${tags(item.tags)}</div>`);
+    const item = data.cases[Number(button.dataset.case)]; showContent(item.title, `${image(item.image, item.title, 500, 400, 'dialog-illustration')}<p class="dialog-intro">${esc(item.description)}</p><div class="tags">${window.RedisUI.badge(item.template, "secondary")}${tags(item.tags)}</div>`);
   }));
   $$('.post-card').forEach(button => button.addEventListener('click', () => {
     const post = data.posts[Number(button.dataset.post)]; showContent(post.title, `${image(post.image, '', 349, 349, 'dialog-illustration')}<p class="dialog-intro">${esc(post.author)} · ${esc(post.date)} · ${esc(post.time)}</p><div class="tags">${tags([post.category])}</div>`);

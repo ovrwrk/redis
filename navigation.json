@@ -1,0 +1,157 @@
+[
+  [
+    {
+      "title": "Интернет-магазин",
+      "description": "Каталог, корзина, оплата и заказы прямо в мессенджере",
+      "image": "assets/media/nav-shop.png",
+      "href": "shop.html",
+      "action": null
+    },
+    {
+      "title": "Онлайн-запись",
+      "description": "Расписание, услуги и запись клиентов без звонков",
+      "image": "assets/media/nav-booking.png",
+      "href": "booking.html",
+      "action": null
+    },
+    {
+      "title": "Сервис бронирования",
+      "description": "Бронирование времени, мест и ресурсов онлайн",
+      "image": "assets/media/nav-reservation.png",
+      "href": "reservation.html",
+      "action": null
+    },
+    {
+      "title": "Нестандартные решения",
+      "description": "Соберите свой сценарий под процессы вашего бизнеса",
+      "image": "assets/media/nav-custom.png",
+      "href": "custom.html",
+      "action": null
+    },
+    {
+      "title": "Демо",
+      "description": "Посмотрите, как Редис работает на реальном сценарии",
+      "image": "assets/media/nav-demo.png",
+      "href": null,
+      "action": "demo"
+    },
+    {
+      "title": "Визитка бизнеса",
+      "description": "Расскажите о себе и привлекайте клиентов даже без сайта и соцсетей",
+      "image": "assets/media/nav-visit.png",
+      "href": "business-card.html",
+      "action": null
+    }
+  ],
+  [
+    {
+      "title": "Кафе и ресторан",
+      "description": "Меню, заказы, оплата и программа лояльности",
+      "image": "assets/media/nav-restaurant.png",
+      "href": "solutions/restaurant.html",
+      "action": null
+    },
+    {
+      "title": "Салон красоты",
+      "description": "Онлайн-запись, мастера, услуги и работа с клиентами",
+      "image": "assets/media/nav-beauty.png",
+      "href": "solutions/beauty.html",
+      "action": null
+    },
+    {
+      "title": "Медицинский центр",
+      "description": "Расписание специалистов и онлайн-запись на приём",
+      "image": "assets/media/nav-med.png",
+      "href": "solutions/medical.html",
+      "action": null
+    },
+    {
+      "title": "Служба доставки",
+      "description": "Приём заказов, статусы и управление доставкой",
+      "image": "assets/media/nav-delivery.png",
+      "href": "solutions/delivery.html",
+      "action": null
+    },
+    {
+      "title": "Спортзалы",
+      "description": "Расписание, абонементы и запись на занятия",
+      "image": "assets/media/nav-fitness.png",
+      "href": "solutions/fitness.html",
+      "action": null
+    },
+    {
+      "title": "Производство и тех. услуги",
+      "description": "Каталог услуг, примеры работ и обработка заявок от клиентов",
+      "image": "assets/media/nav-service.png",
+      "href": "solutions/services.html",
+      "action": null
+    }
+  ],
+  [
+    {
+      "title": "Интеграции",
+      "description": "Готовые интеграции для вашего бизнеса",
+      "image": "assets/media/nav-integrations.png",
+      "href": "integrations.html",
+      "action": null
+    },
+    {
+      "title": "Помощь",
+      "description": "База знаний и обращения в поддержку",
+      "image": "assets/media/nav-help.png",
+      "href": "help.html",
+      "action": null
+    },
+    {
+      "title": "Партнёрство",
+      "description": "Партнёрская программа «Рeдис» для агентств и интеграторов",
+      "image": "assets/media/nav-partners.png",
+      "href": "partners.html",
+      "action": null
+    }
+  ],
+  [
+    {
+      "title": "Кейсы",
+      "description": "Не список функций, а конкретные сценарии и результат",
+      "image": "assets/media/nav-cases.png",
+      "href": "cases.html",
+      "action": null
+    },
+    {
+      "title": "Блог",
+      "description": "Блог об автоматизации коммерции и Mini Apps",
+      "image": "assets/media/nav-blog.png",
+      "href": "blog.html",
+      "action": null
+    },
+    {
+      "title": "О нас",
+      "description": "Кто мы и как развиваем Редис",
+      "image": "assets/media/nav-about.png",
+      "href": "about.html",
+      "action": null
+    },
+    {
+      "title": "Идеи развития",
+      "description": "Предлагайте идеи и голосуйте за новые функции",
+      "image": "assets/media/nav-ideas.png",
+      "href": "roadmap.html",
+      "action": null
+    },
+    {
+      "title": "Документы",
+      "description": "Условия использования и правовая информация",
+      "image": "assets/media/nav-docs.png",
+      "href": "documents.html",
+      "action": null
+    },
+    {
+      "title": "Контакты",
+      "description": "Свяжитесь с нами по любым вопросам",
+      "image": "assets/media/nav-contacts.png",
+      "href": "contacts.html",
+      "action": null
+    }
+  ]
+]

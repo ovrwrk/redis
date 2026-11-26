@@ -7,15 +7,15 @@ const read = p => fs.readFileSync(path.join(root,p),'utf8');
 const html=read('index.html'),css=read('tokens.css')+'\n'+read('styles.css')+'\n'+read('components.css');
 const source=JSON.parse(read('assets/tokens/Redis_variables.json'));
 const manifest=JSON.parse(read('assets/tokens/manifest.json'));
-test('all exported tokens and each collection mode are present, with valid aliases',()=>{
+test('working collections are exported with valid aliases and Core is excluded',()=>{
  const vars=source.collections.flatMap(c=>c.groups.flatMap(g=>g.variables));
- assert.equal(vars.length,238);assert.equal(manifest.length,vars.length);
- assert.equal(new Set(manifest.map(x=>x.css)).size,238);
+ assert.equal(vars.length,238);assert.equal(manifest.length,207);
+ assert.equal(new Set(manifest.map(x=>x.css)).size,207);
  for(const item of manifest)assert.ok(css.includes(item.css+':'),item.name);
  const definitions=new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(m=>m[1]));
  for(const m of css.matchAll(/var\((--[\w-]+)/g))assert.ok(definitions.has(m[1])||['--scheme-image','--cta-image'].includes(m[1]),m[1]);
- for(const c of source.collections)for(const mode of c.modes)for(const g of c.groups)for(const v of g.variables){
-  const val=v.valuesByMode[mode.modeId];if(val.isAlias){const alias=manifest.find(x=>x.name===val.aliasName);assert.ok(alias);assert.ok(read('tokens.css').includes('var('+alias.css+')'));}
+ for(const c of source.collections.filter(c=>c.name!=='core'))for(const mode of c.modes)for(const g of c.groups)for(const v of g.variables){
+  const val=v.valuesByMode[mode.modeId];if(val.isAlias){const alias=manifest.find(x=>x.name===val.aliasName);if(alias)assert.ok(read('tokens.css').includes('var('+alias.css+')'));else assert.ok(source.collections.find(c=>c.name==='core').groups.some(g=>g.variables.some(x=>x.name===val.aliasName))); }
  }
  for(const selector of ['data-color-mode="dark"','data-ui-size="sm"','data-ui-size="lg"','data-radius="pill"'])assert.ok(css.includes(selector));
  assert.ok(css.includes('(width <= 576px)'));assert.ok(css.includes('(width <= 768px)'));
@@ -37,7 +37,7 @@ test('header has page routes and accessible dropdowns without search or hamburge
  assert.equal((header.match(/class="button button-dark login"/g)||[]).length,1);
  assert.ok(!header.includes('nav-chevron'));
  assert.ok(read('components.css').includes('background:var(--color-black-3)'));
- assert.ok(read('components.css').includes('blur(calc(var(--core-bg-blur)/2))'));
+ assert.ok(read('components.css').includes('blur(100px)'));
  const routes=JSON.parse(read('routes.json'));
  for(const m of html.matchAll(/<a[^>]*href="([^"]+\.html)"/g))assert.ok([...routes.implemented,...routes.planned].includes(m[1]));
 });
@@ -59,4 +59,17 @@ test('shared controls replace page-specific FAQ toggles and price labels',()=>{
  assert.ok(!read('app.js').includes('faq-toggle'));
  assert.ok(html.includes('id="hero-create"'));assert.ok(html.includes('#icon-launch'));
  assert.ok(read('components.css').includes('background:var(--control-gradient); opacity:0; transition:opacity .2s'));
+});
+
+test('CSS does not declare or use Core collection variables',()=>{
+ assert.ok(!css.includes('--core-'));
+ assert.ok(manifest.every(item=>item.collection!=='core'));
+});
+test('favicon archive is wired with relative Pages-safe manifest icons',()=>{
+ for(const name of ['favicon.svg','favicon.ico','favicon-96x96.png','apple-touch-icon.png']){
+  assert.ok(html.includes('assets/favicon/'+name));assert.ok(fs.statSync(path.join(root,'assets/favicon',name)).size>0);
+ }
+ const m=JSON.parse(read('assets/favicon/site.webmanifest'));
+ assert.equal(m.name,'Редис');
+ for(const icon of m.icons){assert.ok(!icon.src.startsWith('/'));assert.ok(fs.statSync(path.join(root,'assets/favicon',icon.src)).size>0);}
 });

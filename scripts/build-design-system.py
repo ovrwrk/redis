@@ -12,7 +12,7 @@ assert len(byname)==len(variables)
 manifest=[]
 def value(v,m):
  x=v['valuesByMode'][m]
- if x['isAlias']: return 'var('+byname[x['aliasName']]+')'
+ if x['isAlias'] and not byname[x['aliasName']].startswith('--core-'): return 'var('+byname[x['aliasName']]+')'
  val=x['value']
  if v['type']=='COLOR':
   rgb=val['rgba'];return 'rgb('+ ' '.join(str(round(rgb[k]*255,4)) for k in 'rgb')+' / '+str(round(rgb['a'],6))+')'
@@ -22,6 +22,7 @@ def value(v,m):
 css=['/* Generated from Redis_variables.json. Do not edit. Aliases remain CSS references. */']
 queries={'sm':'(width < 1200px)','tablet':'(width <= 768px)','mobile':'(width <= 576px)'}
 for c in data['collections']:
+ if c['name']=='core': continue  # Figma-only workarounds are not a web design-token collection.
  vs=[v for cc,v in variables if cc==c]
  for i,m in enumerate(c['modes']):
   rules='\n'.join('  '+byname[v['name']]+': '+value(v,m['modeId'])+';' for v in vs)
@@ -54,4 +55,4 @@ html=(ROOT/'index.html').read_text();html=re.sub(r'\n?<!-- SVG SPRITE START -->[
 inline=serialized.replace('<svg ','<svg class="svg-sprite" aria-hidden="true" focusable="false" ',1)
 html=html.replace('<body>','<body>\n<!-- SVG SPRITE START -->'+inline+'<!-- SVG SPRITE END -->')
 (ROOT/'index.html').write_text(html)
-print(f'Generated {len(variables)} tokens and {len(list(defs))} symbols')
+print(f'Generated {len(manifest)} web tokens and {len(list(defs))} symbols')
