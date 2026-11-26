@@ -1,0 +1,10 @@
+import { cpSync, mkdirSync, rmSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+const root = fileURLToPath(new URL('.', import.meta.url));
+const dist = join(root, 'dist');
+rmSync(dist, { recursive: true, force: true });
+mkdirSync(dist, { recursive: true });
+for (const file of ['index.html', 'styles.css', 'tokens.css', 'components.css', 'app.js', 'search.js', 'content.js']) cpSync(join(root, file), join(dist, file));
+for (const dir of ['media', 'fonts', 'sequence', 'icons', 'tokens']) cpSync(join(root, 'assets', dir), join(dist, 'assets', dir), { recursive: true });
+console.log('Static files copied to dist/');

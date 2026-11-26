@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "VariableID:2611:11397",
+    "collection": "color",
+    "name": "product/green",
+    "css": "--color-product-green",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2611:11398",
+    "collection": "color",
+    "name": "product/pink",
+    "css": "--color-product-pink",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2611:11399",
+    "collection": "color",
+    "name": "product/blue",
+    "css": "--color-product-blue",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2611:11400",
+    "collection": "color",
+    "name": "product/purple",
+    "css": "--color-product-purple",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2349:10598",
+    "collection": "color",
+    "name": "bg/0",
+    "css": "--color-bg-0",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2501:23017",
+    "collection": "color",
+    "name": "bg/100",
+    "css": "--color-bg-100",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18253",
+    "collection": "color",
+    "name": "bg/200",
+    "css": "--color-bg-200",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18254",
+    "collection": "color",
+    "name": "bg/300",
+    "css": "--color-bg-300",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18255",
+    "collection": "color",
+    "name": "bg/500",
+    "css": "--color-bg-500",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2404:16634",
+    "collection": "color",
+    "name": "bg/900",
+    "css": "--color-bg-900",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2404:13639",
+    "collection": "color",
+    "name": "border/0",
+    "css": "--color-border-0",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:733",
+    "collection": "color",
+    "name": "border/100",
+    "css": "--color-border-100",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:734",
+    "collection": "color",
+    "name": "border/200",
+    "css": "--color-border-200",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:735",
+    "collection": "color",
+    "name": "border/300",
+    "css": "--color-border-300",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2983:18280",
+    "collection": "color",
+    "name": "border/900",
+    "css": "--color-border-900",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2628:11023",
+    "collection": "color",
+    "name": "border/purple",
+    "css": "--color-border-purple",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2072:2340",
+    "collection": "color",
+    "name": "gs/0",
+    "css": "--color-gs-0",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:49",
+    "collection": "color",
+    "name": "gs/100",
+    "css": "--color-gs-100",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:52",
+    "collection": "color",
+    "name": "gs/200",
+    "css": "--color-gs-200",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:48",
+    "collection": "color",
+    "name": "gs/300",
+    "css": "--color-gs-300",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:55",
+    "collection": "color",
+    "name": "gs/400",
+    "css": "--color-gs-400",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:53",
+    "collection": "color",
+    "name": "gs/500",
+    "css": "--color-gs-500",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:56",
+    "collection": "color",
+    "name": "gs/600",
+    "css": "--color-gs-600",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:50",
+    "collection": "color",
+    "name": "gs/700",
+    "css": "--color-gs-700",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:57",
+    "collection": "color",
+    "name": "gs/800",
+    "css": "--color-gs-800",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:47",
+    "collection": "color",
+    "name": "gs/900",
+    "css": "--color-gs-900",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:15:128",
+    "collection": "color",
+    "name": "text/primary",
+    "css": "--color-text-primary",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:15:129",
+    "collection": "color",
+    "name": "text/secondary",
+    "css": "--color-text-secondary",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:15:131",
+    "collection": "color",
+    "name": "text/tertiary",
+    "css": "--color-text-tertiary",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:15:130",
+    "collection": "color",
+    "name": "text/white",
+    "css": "--color-text-white",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2006:22731",
+    "collection": "color",
+    "name": "text/blue",
+    "css": "--color-text-blue",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2014:1628",
+    "collection": "color",
+    "name": "text/pink",
+    "css": "--color-text-pink",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2078:3364",
+    "collection": "color",
+    "name": "text/purple",
+    "css": "--color-text-purple",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7732",
+    "collection": "color",
+    "name": "validation/error-color",
+    "css": "--color-validation-error-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7740",
+    "collection": "color",
+    "name": "validation/error-bg",
+    "css": "--color-validation-error-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:8878",
+    "collection": "color",
+    "name": "validation/warning-color",
+    "css": "--color-validation-warning-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:8879",
+    "collection": "color",
+    "name": "validation/warning-bg",
+    "css": "--color-validation-warning-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:8880",
+    "collection": "color",
+    "name": "validation/sucсess-color",
+    "css": "--color-validation-success-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:8881",
+    "collection": "color",
+    "name": "validation/sucсess-bg",
+    "css": "--color-validation-success-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:4",
+    "collection": "color",
+    "name": "primary/color",
+    "css": "--color-primary-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27977",
+    "collection": "color",
+    "name": "primary/divider",
+    "css": "--color-primary-divider",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:112",
+    "collection": "color",
+    "name": "primary/bg",
+    "css": "--color-primary-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3875",
+    "collection": "color",
+    "name": "primary/border",
+    "css": "--color-primary-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:10:3885",
+    "collection": "color",
+    "name": "primary/outline-color",
+    "css": "--color-primary-outline-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:21740",
+    "collection": "color",
+    "name": "primary/ghost-color",
+    "css": "--color-primary-ghost-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:21734",
+    "collection": "color",
+    "name": "primary/ghost-bg",
+    "css": "--color-primary-ghost-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27996",
+    "collection": "color",
+    "name": "primary/ghost-border",
+    "css": "--color-primary-ghost-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:6:2499",
+    "collection": "color",
+    "name": "primary/active-bg",
+    "css": "--color-primary-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3877",
+    "collection": "color",
+    "name": "primary/active-border",
+    "css": "--color-primary-active-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:5:2496",
+    "collection": "color",
+    "name": "focus-ring",
+    "css": "--color-focus-ring",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6756",
+    "collection": "color",
+    "name": "bs",
+    "css": "--color-bs",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3874",
+    "collection": "color",
+    "name": "transparent",
+    "css": "--color-transparent",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2390:24754",
+    "collection": "color",
+    "name": "bs__action",
+    "css": "--color-bs-action",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2938:23834",
+    "collection": "color",
+    "name": "black ,3",
+    "css": "--color-black-3",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2967:21540",
+    "collection": "color",
+    "name": "black ,1",
+    "css": "--color-black-1",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2983:19348",
+    "collection": "color",
+    "name": "white ,2",
+    "css": "--color-white-2",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:6:2619",
+    "collection": "color",
+    "name": "secondary/color",
+    "css": "--color-secondary-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27981",
+    "collection": "color",
+    "name": "secondary/divider",
+    "css": "--color-secondary-divider",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:6:2620",
+    "collection": "color",
+    "name": "secondary/bg",
+    "css": "--color-secondary-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3878",
+    "collection": "color",
+    "name": "secondary/border",
+    "css": "--color-secondary-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:10:3886",
+    "collection": "color",
+    "name": "secondary/outline-color",
+    "css": "--color-secondary-outline-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27984",
+    "collection": "color",
+    "name": "secondary/ghost-color",
+    "css": "--color-secondary-ghost-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:21737",
+    "collection": "color",
+    "name": "secondary/ghost-bg",
+    "css": "--color-secondary-ghost-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27997",
+    "collection": "color",
+    "name": "secondary/ghost-border",
+    "css": "--color-secondary-ghost-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:6:2622",
+    "collection": "color",
+    "name": "secondary/active-bg",
+    "css": "--color-secondary-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3881",
+    "collection": "color",
+    "name": "secondary/active-border",
+    "css": "--color-secondary-active-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:8:2864",
+    "collection": "color",
+    "name": "tertiary/color",
+    "css": "--color-tertiary-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27985",
+    "collection": "color",
+    "name": "tertiary/divider",
+    "css": "--color-tertiary-divider",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:8:2865",
+    "collection": "color",
+    "name": "tertiary/bg",
+    "css": "--color-tertiary-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3879",
+    "collection": "color",
+    "name": "tertiary/border",
+    "css": "--color-tertiary-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:10:3887",
+    "collection": "color",
+    "name": "tertiary/outline-color",
+    "css": "--color-tertiary-outline-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:21742",
+    "collection": "color",
+    "name": "tertiary/ghost-color",
+    "css": "--color-tertiary-ghost-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:21941",
+    "collection": "color",
+    "name": "tertiary/ghost-bg",
+    "css": "--color-tertiary-ghost-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27998",
+    "collection": "color",
+    "name": "tertiary/ghost-border",
+    "css": "--color-tertiary-ghost-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:8:2867",
+    "collection": "color",
+    "name": "tertiary/active-bg",
+    "css": "--color-tertiary-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:9:3884",
+    "collection": "color",
+    "name": "tertiary/active-border",
+    "css": "--color-tertiary-active-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20742",
+    "collection": "color",
+    "name": "red/color",
+    "css": "--color-red-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27987",
+    "collection": "color",
+    "name": "red/divider",
+    "css": "--color-red-divider",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18525",
+    "collection": "color",
+    "name": "red/bg",
+    "css": "--color-red-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18527",
+    "collection": "color",
+    "name": "red/border",
+    "css": "--color-red-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18738",
+    "collection": "color",
+    "name": "red/outline-color",
+    "css": "--color-red-outline-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:28001",
+    "collection": "color",
+    "name": "red/outline-divider",
+    "css": "--color-red-outline-divider",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27988",
+    "collection": "color",
+    "name": "red/ghost-color",
+    "css": "--color-red-ghost-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2316:18739",
+    "collection": "color",
+    "name": "red/ghost-bg",
+    "css": "--color-red-ghost-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27999",
+    "collection": "color",
+    "name": "red/ghost-border",
+    "css": "--color-red-ghost-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27989",
+    "collection": "color",
+    "name": "red/active-bg",
+    "css": "--color-red-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2336:27990",
+    "collection": "color",
+    "name": "red/active-border",
+    "css": "--color-red-active-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2445:116766",
+    "collection": "color",
+    "name": "pink/color",
+    "css": "--color-pink-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20734",
+    "collection": "color",
+    "name": "pink/bg",
+    "css": "--color-pink-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2078:3489",
+    "collection": "color",
+    "name": "purple/color",
+    "css": "--color-purple-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20745",
+    "collection": "color",
+    "name": "purple/bg",
+    "css": "--color-purple-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2014:1651",
+    "collection": "color",
+    "name": "blue/color",
+    "css": "--color-blue-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20748",
+    "collection": "color",
+    "name": "blue/bg",
+    "css": "--color-blue-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20749",
+    "collection": "color",
+    "name": "blue/hover-bg",
+    "css": "--color-blue-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2004:20750",
+    "collection": "color",
+    "name": "blue/active-bg",
+    "css": "--color-blue-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6974",
+    "collection": "color",
+    "name": "option/color",
+    "css": "--color-option-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6976",
+    "collection": "color",
+    "name": "option/bg",
+    "css": "--color-option-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6982",
+    "collection": "color",
+    "name": "option/hover-bg",
+    "css": "--color-option-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6983",
+    "collection": "color",
+    "name": "option/active-bg",
+    "css": "--color-option-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6984",
+    "collection": "color",
+    "name": "option/selected-color",
+    "css": "--color-option-selected-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6985",
+    "collection": "color",
+    "name": "option/selected-bg",
+    "css": "--color-option-selected-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6986",
+    "collection": "color",
+    "name": "option/selected-hover-bg",
+    "css": "--color-option-selected-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:18:6987",
+    "collection": "color",
+    "name": "option/selected-active-bg",
+    "css": "--color-option-selected-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7300",
+    "collection": "color",
+    "name": "select/color",
+    "css": "--color-select-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7301",
+    "collection": "color",
+    "name": "select/bg",
+    "css": "--color-select-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7311",
+    "collection": "color",
+    "name": "select/border",
+    "css": "--color-select-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7302",
+    "collection": "color",
+    "name": "select/hover-bg",
+    "css": "--color-select-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7303",
+    "collection": "color",
+    "name": "select/active-bg",
+    "css": "--color-select-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7304",
+    "collection": "color",
+    "name": "select/selected-color",
+    "css": "--color-select-selected-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7305",
+    "collection": "color",
+    "name": "select/selected-bg",
+    "css": "--color-select-selected-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7306",
+    "collection": "color",
+    "name": "select/selected-hover-bg",
+    "css": "--color-select-selected-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7307",
+    "collection": "color",
+    "name": "select/selected-active-bg",
+    "css": "--color-select-selected-active-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7643",
+    "collection": "color",
+    "name": "input text/color",
+    "css": "--color-input-text-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7644",
+    "collection": "color",
+    "name": "input text/bg",
+    "css": "--color-input-text-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7645",
+    "collection": "color",
+    "name": "input text/border",
+    "css": "--color-input-text-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7652",
+    "collection": "color",
+    "name": "input text/hover-border",
+    "css": "--color-input-text-hover-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7934",
+    "collection": "color",
+    "name": "input text/placeholder-color",
+    "css": "--color-input-text-placeholder-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:7993",
+    "collection": "color",
+    "name": "input text/readonly-color",
+    "css": "--color-input-text-readonly-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:10988",
+    "collection": "color",
+    "name": "check/bg",
+    "css": "--color-check-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:10986",
+    "collection": "color",
+    "name": "check/placeholder",
+    "css": "--color-check-placeholder",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:10948",
+    "collection": "color",
+    "name": "check/border",
+    "css": "--color-check-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:11068",
+    "collection": "color",
+    "name": "check/checked-color",
+    "css": "--color-check-checked-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15184",
+    "collection": "color",
+    "name": "check/checked-bg",
+    "css": "--color-check-checked-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:19:11067",
+    "collection": "color",
+    "name": "check/checked-border",
+    "css": "--color-check-checked-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15174",
+    "collection": "color",
+    "name": "radio/color",
+    "css": "--color-radio-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15175",
+    "collection": "color",
+    "name": "radio/bg",
+    "css": "--color-radio-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15176",
+    "collection": "color",
+    "name": "radio/placeholder",
+    "css": "--color-radio-placeholder",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15177",
+    "collection": "color",
+    "name": "radio/border",
+    "css": "--color-radio-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15178",
+    "collection": "color",
+    "name": "radio/hover-border",
+    "css": "--color-radio-hover-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15179",
+    "collection": "color",
+    "name": "radio/checked-color",
+    "css": "--color-radio-checked-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15180",
+    "collection": "color",
+    "name": "radio/checked-border",
+    "css": "--color-radio-checked-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15181",
+    "collection": "color",
+    "name": "radio/checked-hover-bg",
+    "css": "--color-radio-checked-hover-bg",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15182",
+    "collection": "color",
+    "name": "radio/checked-hover-border",
+    "css": "--color-radio-checked-hover-border",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:2381:15183",
+    "collection": "color",
+    "name": "radio/readonly-color",
+    "css": "--color-radio-readonly-color",
+    "type": "COLOR"
+  },
+  {
+    "id": "VariableID:3:7",
+    "collection": "ui-size",
+    "name": "padding-y__input",
+    "css": "--ui-size-padding-y-input",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:4:139",
+    "collection": "ui-size",
+    "name": "padding-x__input",
+    "css": "--ui-size-padding-x-input",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:6:2500",
+    "collection": "ui-size",
+    "name": "min-size__input",
+    "css": "--ui-size-min-size-input",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2248:11123",
+    "collection": "ui-size",
+    "name": "min-size__badge",
+    "css": "--ui-size-min-size-badge",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2237:12813",
+    "collection": "ui-size",
+    "name": "padding-y__badge",
+    "css": "--ui-size-padding-y-badge",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2237:12814",
+    "collection": "ui-size",
+    "name": "padding-x__badge",
+    "css": "--ui-size-padding-x-badge",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:6:2503",
+    "collection": "ui-size",
+    "name": "gap__input",
+    "css": "--ui-size-gap-input",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:6",
+    "collection": "breakpoint",
+    "name": "layout/width",
+    "css": "--breakpoint-layout-width",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:81",
+    "collection": "breakpoint",
+    "name": "layout/height",
+    "css": "--breakpoint-layout-height",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:85",
+    "collection": "breakpoint",
+    "name": "layout/min-width",
+    "css": "--breakpoint-layout-min-width",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:86",
+    "collection": "breakpoint",
+    "name": "layout/max-width",
+    "css": "--breakpoint-layout-max-width",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2004:20946",
+    "collection": "breakpoint",
+    "name": "layout/body-min-height",
+    "css": "--breakpoint-layout-body-min-height",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2616:10875",
+    "collection": "breakpoint",
+    "name": "section/overlap-section",
+    "css": "--breakpoint-section-overlap-section",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2616:10877",
+    "collection": "breakpoint",
+    "name": "section/padding-section-y-top",
+    "css": "--breakpoint-section-padding-section-y-top",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2616:10910",
+    "collection": "breakpoint",
+    "name": "section/padding-section-y-top-start",
+    "css": "--breakpoint-section-padding-section-y-top-start",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2222:15660",
+    "collection": "breakpoint",
+    "name": "section/padding-section-y-bottom",
+    "css": "--breakpoint-section-padding-section-y-bottom",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2616:10876",
+    "collection": "breakpoint",
+    "name": "section/radius-section",
+    "css": "--breakpoint-section-radius-section",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:87",
+    "collection": "breakpoint",
+    "name": "container/max-width",
+    "css": "--breakpoint-container-max-width",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:91",
+    "collection": "breakpoint",
+    "name": "container/padding-x",
+    "css": "--breakpoint-container-padding-x",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:105",
+    "collection": "breakpoint",
+    "name": "typography/font-size/display",
+    "css": "--breakpoint-typography-font-size-display",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3493:85806",
+    "collection": "breakpoint",
+    "name": "typography/font-size/display-2",
+    "css": "--breakpoint-typography-font-size-display-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:103",
+    "collection": "breakpoint",
+    "name": "typography/font-size/h1",
+    "css": "--breakpoint-typography-font-size-h1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:97",
+    "collection": "breakpoint",
+    "name": "typography/font-size/h2",
+    "css": "--breakpoint-typography-font-size-h2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:98",
+    "collection": "breakpoint",
+    "name": "typography/font-size/h3",
+    "css": "--breakpoint-typography-font-size-h3",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:96",
+    "collection": "breakpoint",
+    "name": "typography/font-size/h4",
+    "css": "--breakpoint-typography-font-size-h4",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2404:14366",
+    "collection": "breakpoint",
+    "name": "typography/font-size/p",
+    "css": "--breakpoint-typography-font-size-p",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:80",
+    "collection": "breakpoint",
+    "name": "typography/font-size/base",
+    "css": "--breakpoint-typography-font-size-base",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:4:133",
+    "collection": "breakpoint",
+    "name": "typography/font-size/caption",
+    "css": "--breakpoint-typography-font-size-caption",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:19:7297",
+    "collection": "breakpoint",
+    "name": "typography/font-size/muted",
+    "css": "--breakpoint-typography-font-size-muted",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2031:5522",
+    "collection": "breakpoint",
+    "name": "typography/padding-y/display",
+    "css": "--breakpoint-typography-padding-y-display",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2031:5523",
+    "collection": "breakpoint",
+    "name": "typography/padding-y/h1",
+    "css": "--breakpoint-typography-padding-y-h1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2041:6524",
+    "collection": "breakpoint",
+    "name": "typography/padding-y/p",
+    "css": "--breakpoint-typography-padding-y-p",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3493:81592",
+    "collection": "breakpoint",
+    "name": "fixed/width-4-cols",
+    "css": "--breakpoint-fixed-width-4-cols",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2280:12336",
+    "collection": "breakpoint",
+    "name": "fixed/width-3-cols",
+    "css": "--breakpoint-fixed-width-3-cols",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2280:12472",
+    "collection": "breakpoint",
+    "name": "fixed/width-2-cols",
+    "css": "--breakpoint-fixed-width-2-cols",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2630:14440",
+    "collection": "breakpoint",
+    "name": "fixed/width-1-cols",
+    "css": "--breakpoint-fixed-width-1-cols",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3516:76131",
+    "collection": "breakpoint",
+    "name": "fixed/height-500",
+    "css": "--breakpoint-fixed-height-500",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3493:77268",
+    "collection": "breakpoint",
+    "name": "fixed/height-400",
+    "css": "--breakpoint-fixed-height-400",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3493:83559",
+    "collection": "breakpoint",
+    "name": "fixed/height-250",
+    "css": "--breakpoint-fixed-height-250",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3493:88896",
+    "collection": "breakpoint",
+    "name": "fixed/height-100",
+    "css": "--breakpoint-fixed-height-100",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3:9",
+    "collection": "base",
+    "name": "display",
+    "css": "--base-display",
+    "type": "STRING"
+  },
+  {
+    "id": "VariableID:3:10",
+    "collection": "base",
+    "name": "body",
+    "css": "--base-body",
+    "type": "STRING"
+  },
+  {
+    "id": "VariableID:3:76",
+    "collection": "base",
+    "name": "stroke/1",
+    "css": "--base-stroke-1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:8:3388",
+    "collection": "base",
+    "name": "stroke/2",
+    "css": "--base-stroke-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:9:3811",
+    "collection": "base",
+    "name": "stroke/icon",
+    "css": "--base-stroke-icon",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14433",
+    "collection": "base",
+    "name": "spacer/,25",
+    "css": "--base-spacer-0-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14429",
+    "collection": "base",
+    "name": "spacer/,5",
+    "css": "--base-spacer-0-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14430",
+    "collection": "base",
+    "name": "spacer/,75",
+    "css": "--base-spacer-0-75",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14432",
+    "collection": "base",
+    "name": "spacer/1",
+    "css": "--base-spacer-1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2237:13256",
+    "collection": "base",
+    "name": "spacer/1,25",
+    "css": "--base-spacer-1-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14431",
+    "collection": "base",
+    "name": "spacer/1,5",
+    "css": "--base-spacer-1-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14428",
+    "collection": "base",
+    "name": "spacer/2",
+    "css": "--base-spacer-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2284:12740",
+    "collection": "base",
+    "name": "spacer/3",
+    "css": "--base-spacer-3",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14427",
+    "collection": "base",
+    "name": "spacer/4",
+    "css": "--base-spacer-4",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2875:17495",
+    "collection": "base",
+    "name": "spacer/8",
+    "css": "--base-spacer-8",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2237:13289",
+    "collection": "base",
+    "name": "border-radius/,25",
+    "css": "--base-border-radius-0-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14453",
+    "collection": "base",
+    "name": "border-radius/,5",
+    "css": "--base-border-radius-0-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2215:14543",
+    "collection": "base",
+    "name": "border-radius/,75",
+    "css": "--base-border-radius-0-75",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2689:19843",
+    "collection": "base",
+    "name": "border-radius/1",
+    "css": "--base-border-radius-1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2257:11977",
+    "collection": "base",
+    "name": "border-radius/1,5",
+    "css": "--base-border-radius-1-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2601:10677",
+    "collection": "base",
+    "name": "border-radius/1,75",
+    "css": "--base-border-radius-1-75",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2215:14457",
+    "collection": "base",
+    "name": "border-radius/2",
+    "css": "--base-border-radius-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2277:10956",
+    "collection": "base",
+    "name": "border-radius/4,5",
+    "css": "--base-border-radius-4-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14449",
+    "collection": "base",
+    "name": "border-radius/pill",
+    "css": "--base-border-radius-pill",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2799:14984",
+    "collection": "base",
+    "name": "max-width/xs",
+    "css": "--base-max-width-xs",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2280:12335",
+    "collection": "base",
+    "name": "max-width/sm",
+    "css": "--base-max-width-sm",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2280:12334",
+    "collection": "base",
+    "name": "max-width/md",
+    "css": "--base-max-width-md",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2280:12649",
+    "collection": "base",
+    "name": "max-width/lg",
+    "css": "--base-max-width-lg",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2628:12235",
+    "collection": "base",
+    "name": "size/1",
+    "css": "--base-size-1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2628:12237",
+    "collection": "base",
+    "name": "size/1,5",
+    "css": "--base-size-1-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2628:12238",
+    "collection": "base",
+    "name": "size/2",
+    "css": "--base-size-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2628:12241",
+    "collection": "base",
+    "name": "size/4",
+    "css": "--base-size-4",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14395",
+    "collection": "core",
+    "name": "opacity/disabled",
+    "css": "--core-opacity-disabled",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14394",
+    "collection": "core",
+    "name": "opacity/hide",
+    "css": "--core-opacity-hide",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14393",
+    "collection": "core",
+    "name": "opacity/show",
+    "css": "--core-opacity-show",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14405",
+    "collection": "core",
+    "name": "font-weight/normal",
+    "css": "--core-font-weight-normal",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14404",
+    "collection": "core",
+    "name": "font-weight/medium",
+    "css": "--core-font-weight-medium",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14403",
+    "collection": "core",
+    "name": "font-weight/semibold",
+    "css": "--core-font-weight-semibold",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2868:17166",
+    "collection": "core",
+    "name": "font-weight/bold",
+    "css": "--core-font-weight-bold",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14383",
+    "collection": "core",
+    "name": "rem/,0625",
+    "css": "--core-rem-0-0625",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14384",
+    "collection": "core",
+    "name": "rem/,125",
+    "css": "--core-rem-0-125",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14369",
+    "collection": "core",
+    "name": "rem/,25",
+    "css": "--core-rem-0-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14370",
+    "collection": "core",
+    "name": "rem/,5",
+    "css": "--core-rem-0-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14380",
+    "collection": "core",
+    "name": "rem/,75",
+    "css": "--core-rem-0-75",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14376",
+    "collection": "core",
+    "name": "rem/,875",
+    "css": "--core-rem-0-875",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14374",
+    "collection": "core",
+    "name": "rem/1",
+    "css": "--core-rem-1",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14368",
+    "collection": "core",
+    "name": "rem/1,125",
+    "css": "--core-rem-1-125",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14367",
+    "collection": "core",
+    "name": "rem/1,25",
+    "css": "--core-rem-1-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14378",
+    "collection": "core",
+    "name": "rem/1,5",
+    "css": "--core-rem-1-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14381",
+    "collection": "core",
+    "name": "rem/1,75",
+    "css": "--core-rem-1-75",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14379",
+    "collection": "core",
+    "name": "rem/2",
+    "css": "--core-rem-2",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14372",
+    "collection": "core",
+    "name": "rem/2,25",
+    "css": "--core-rem-2-25",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14377",
+    "collection": "core",
+    "name": "rem/2,5",
+    "css": "--core-rem-2-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14382",
+    "collection": "core",
+    "name": "rem/3",
+    "css": "--core-rem-3",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14375",
+    "collection": "core",
+    "name": "rem/3,5",
+    "css": "--core-rem-3-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14385",
+    "collection": "core",
+    "name": "rem/4",
+    "css": "--core-rem-4",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14373",
+    "collection": "core",
+    "name": "rem/4,5",
+    "css": "--core-rem-4-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2214:14371",
+    "collection": "core",
+    "name": "rem/5",
+    "css": "--core-rem-5",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3517:89075",
+    "collection": "core",
+    "name": "rem/6",
+    "css": "--core-rem-6",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2875:17494",
+    "collection": "core",
+    "name": "rem/8",
+    "css": "--core-rem-8",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:2237:11246",
+    "collection": "core",
+    "name": "bg-blur",
+    "css": "--core-bg-blur",
+    "type": "FLOAT"
+  },
+  {
+    "id": "VariableID:3111:27128",
+    "collection": "core",
+    "name": "hide detail",
+    "css": "--core-hide-detail",
+    "type": "BOOLEAN"
+  },
+  {
+    "id": "VariableID:3111:27707",
+    "collection": "core",
+    "name": "show detail",
+    "css": "--core-show-detail",
+    "type": "BOOLEAN"
+  },
+  {
+    "id": "VariableID:2336:35184",
+    "collection": "radius",
+    "name": "input",
+    "css": "--radius-input",
+    "type": "FLOAT"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "implemented": [
+    "index.html"
+  ],
+  "planned": [
+    "about.html",
+    "blog.html",
+    "booking.html",
+    "business-card.html",
+    "cases.html",
+    "contacts.html",
+    "custom.html",
+    "features.html",
+    "help.html",
+    "integrations.html",
+    "partners.html",
+    "pricing.html",
+    "reservation.html",
+    "roadmap.html",
+    "shop.html",
+    "solutions.html",
+    "solutions/beauty.html",
+    "solutions/delivery.html",
+    "solutions/medical.html",
+    "solutions/restaurant.html"
+  ]
+}
