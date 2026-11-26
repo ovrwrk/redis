@@ -55,9 +55,9 @@ body { font-size:var(--breakpoint-typography-font-size-p); }
 
 
 
-.contact-fields input,.search-input { color:var(--color-input-text-color); background:var(--color-input-text-bg); border:var(--base-stroke-1) solid var(--color-input-text-border); border-radius:var(--radius-input); min-height:var(--ui-size-min-size-input); padding:var(--ui-size-padding-y-input) var(--ui-size-padding-x-input); }
-.contact-fields input::placeholder,.search-input::placeholder { color:var(--color-input-text-placeholder-color); }
-.contact-fields input:focus-visible,.search-input:focus-visible { outline:none; border-color:var(--color-focus-ring); box-shadow:var(--focus-shadow); }
+.search-input { color:var(--color-input-text-color); background:var(--color-input-text-bg); border:var(--base-stroke-1) solid var(--color-input-text-border); border-radius:var(--radius-input); min-height:var(--ui-size-min-size-input); padding:var(--ui-size-padding-y-input) var(--ui-size-padding-x-input); }
+.search-input::placeholder { color:var(--color-input-text-placeholder-color); }
+.search-input:focus-visible { outline:none; border-color:var(--color-focus-ring); box-shadow:var(--focus-shadow); }
 input:user-invalid { border-color:var(--color-validation-error-color); }
 input[readonly] { color:var(--color-input-text-readonly-color); }
 .consent { position:relative; }
@@ -82,7 +82,7 @@ input[readonly] { color:var(--color-input-text-readonly-color); }
   .faq-item:not([open]):hover { transform:translateY(calc(-1 * var(--base-spacer-0-25))); }
   .faq-item:not([open]):hover summary { color:var(--color-text-secondary); }
 
-  .contact-fields input:hover,.search-input:hover { border-color:var(--color-input-text-hover-border); }
+  .search-input:hover { border-color:var(--color-input-text-hover-border); }
   .text-button:hover,.footer-links a:hover { color:var(--color-text-blue); }
 }
 @media (min-width:769px) and (max-width:1199px) {
@@ -292,3 +292,16 @@ main>.cta-section { z-index:1; }
   padding-inline:var(--carousel-edge);
   scroll-padding-inline:var(--carousel-edge);
 }
+
+/* input/text: the native input covers the whole surface, including the label. */
+.text-field { position:relative; display:block; width:300px; min-width:0; cursor:text; }
+.contact-fields .text-field-input { display:block; width:100%; height:var(--ui-size-min-size-input); min-height:50px; margin:0; padding:25px var(--ui-size-padding-x-input) 9px; border:var(--base-stroke-1) solid var(--color-input-text-border); border-radius:var(--radius-input); background:var(--color-input-text-bg); color:var(--color-input-text-color); font-family:var(--font-heading); font-size:var(--breakpoint-typography-font-size-caption); font-weight:700; line-height:14px; outline:none; }
+.text-field-label { position:absolute; left:calc(var(--ui-size-padding-x-input) + var(--base-stroke-1)); top:50%; transform:translateY(-50%); color:var(--color-input-text-color); font-family:var(--font-heading); font-size:var(--breakpoint-typography-font-size-caption); font-weight:700; line-height:14px; text-transform:uppercase; pointer-events:none; transition:top 100ms ease,transform 100ms ease,font-size 100ms ease; }
+.text-field-input:focus + .text-field-label,.text-field-input:not(:placeholder-shown) + .text-field-label { top:10px; transform:none; font-size:var(--breakpoint-typography-font-size-muted); line-height:14px; font-weight:400; text-transform:none; }
+.contact-fields .text-field-input:focus { border-color:var(--color-input-text-hover-border); outline:none; box-shadow:var(--focus-shadow); }
+.text-field-indicator { position:absolute; top:6px; right:6px; width:6px; height:6px; border-radius:var(--base-border-radius-pill); background:var(--color-validation-warning-color); pointer-events:none; }
+.text-field-input:not(:placeholder-shown):valid ~ .text-field-indicator { background:var(--color-validation-success-color); }
+.text-field-input:not(:placeholder-shown):user-invalid ~ .text-field-indicator { background:var(--color-validation-error-color); }
+.text-field-input:disabled ~ .text-field-label,.text-field-input:disabled ~ .text-field-indicator { opacity:.35; }
+@media (hover:hover) { .contact-fields .text-field-input:hover { border-color:var(--color-input-text-hover-border); } }
+@media (max-width:768px) { .text-field { width:100%; } }
