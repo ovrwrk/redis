@@ -96,7 +96,7 @@
     });
   });
   headerBody.addEventListener('pointerleave', () => { if (media.matches) closeMenu(); });
-  headerBody.addEventListener('focusout', event => { if (!headerBody.contains(event.relatedTarget)) closeMenu(); });
+  headerBody.addEventListener('focusout', event => { if (event.relatedTarget && !headerBody.contains(event.relatedTarget)) closeMenu(); });
   document.addEventListener('click', e => { if (!headerBody.contains(e.target)) closeMenu(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { const open = dropdowns.find(x => x.getAttribute('aria-expanded') === 'true'); if (open) open.focus(); closeMenu(); } });
   window.matchMedia('(min-width:769px)').addEventListener('change', () => closeMenu());
