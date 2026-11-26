@@ -281,3 +281,14 @@ main>.cta-section { z-index:1; }
 .cta-inner { padding-top:0; padding-bottom:0; }
 
 .button>.badge { --ui-size-min-size-badge:20px; --ui-size-padding-y-badge:2px; --ui-size-padding-x-badge:2px; position:absolute; top:-14px; right:-14px; }
+
+/* The image half is flush with the card; only the information half has the 4px inset. */
+.feature-card { padding:0; }
+.feature-copy { margin:var(--base-spacer-0-25); }
+/* Both carousel edges extend to the viewport, keeping the content-aligned first card. */
+.case-carousel,.blog-carousel {
+  --carousel-edge:max(var(--gutter), (100vw - var(--max)) / 2 + var(--gutter));
+  margin-inline:calc(-1 * var(--carousel-edge));
+  padding-inline:var(--carousel-edge);
+  scroll-padding-inline:var(--carousel-edge);
+}

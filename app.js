@@ -97,10 +97,6 @@
   $$('.close-dialog').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
   $$('dialog').forEach(dialog => dialog.addEventListener('click', e => { if (e.target !== dialog) return; const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); }));
   function showFeature(i) { const item = data.features[i]; showContent(item.title, `${image(item.image, item.title, 500, 400, 'dialog-illustration')}<p class="dialog-intro">${esc(item.description)}</p><div class="tags">${tags(item.tags)}</div><div class="dialog-actions"><button class="button button-dark create-app" type="button">${esc(item.cta)}</button></div>`); }
-  $$('.feature-more').forEach(button => button.addEventListener('click', () => showFeature(Number(button.dataset.feature))));
-  $$('.case-open').forEach(button => button.addEventListener('click', () => {
-    const item = data.cases[Number(button.dataset.case)]; showContent(item.title, `${image(item.image, item.title, 500, 400, 'dialog-illustration')}<p class="dialog-intro">${esc(item.description)}</p><div class="tags">${window.RedisUI.badge(item.template, "secondary")}${tags(item.tags)}</div>`);
-  }));
   $$('.post-card').forEach(button => button.addEventListener('click', () => {
     const post = data.posts[Number(button.dataset.post)]; showContent(post.title, `${image(post.image, '', 349, 349, 'dialog-illustration')}<p class="dialog-intro">${esc(post.author)} · ${esc(post.date)} · ${esc(post.time)}</p><div class="tags">${tags([post.category])}</div>`);
   }));
@@ -108,9 +104,6 @@
     showContent('Панель бизнеса и клиентский экран', `<div class="demo-grid">${data.features.slice(0, 3).map((item, i) => `<button type="button" data-demo-feature="${i}">${image(item.image, '', 500, 400)}${esc(item.title)}</button>`).join('')}</div>`);
     $$('[data-demo-feature]').forEach(button => button.addEventListener('click', () => showFeature(Number(button.dataset.demoFeature))));
   }));
-  $('#integration-catalog-open').addEventListener('click', () => {
-    showContent('Каталог интеграций', data.integrations.map(category => `<section><h3>${esc(category.title)}</h3><div class="catalog-chips">${category.items.map(item => `<span class="integration-chip">${image(item.image, '', 24, 24)}${esc(item.name)}</span>`).join('')}</div><hr></section>`).join(''));
-  });
   $('#compare-open').addEventListener('click', () => {
     const rows = [
       ['Приложения', '1', 'До 3', 'До 5', 'До 20'],
