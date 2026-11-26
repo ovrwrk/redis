@@ -81,14 +81,24 @@
   }));
 
   const dropdowns = $$('.nav-dropdown');
-  function closeMenu(except) { dropdowns.forEach(item => { if (item !== except) item.open = false; }); }
+  const headerBody = $('.header-body');
+  function setMenu(item, open) {
+    item.setAttribute('aria-expanded', String(open));
+    document.getElementById(item.getAttribute('aria-controls')).hidden = !open;
+  }
+  function closeMenu(except) { dropdowns.forEach(item => { if (item !== except) setMenu(item, false); }); }
+  function openMenu(item) { closeMenu(item); setMenu(item, true); }
   dropdowns.forEach(item => {
-    item.addEventListener('toggle', () => { if (item.open) closeMenu(item); });
-    item.addEventListener('pointerenter', () => { if (media.matches) { closeMenu(item); item.open = true; } });
-    item.addEventListener('pointerleave', () => { if (media.matches && !item.contains(document.activeElement)) item.open = false; });
+    item.addEventListener('pointerenter', () => { if (media.matches) openMenu(item); });
+    item.addEventListener('click', event => {
+      if (media.matches && event.detail > 0) openMenu(item);
+      else { const open = item.getAttribute('aria-expanded') !== 'true'; closeMenu(); setMenu(item, open); }
+    });
   });
-  document.addEventListener('click', e => { if (!e.target.closest('.primary-nav')) closeMenu(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { const open = dropdowns.find(x => x.open); if (open) open.querySelector('summary').focus(); closeMenu(); } });
+  headerBody.addEventListener('pointerleave', () => { if (media.matches) closeMenu(); });
+  headerBody.addEventListener('focusout', event => { if (!headerBody.contains(event.relatedTarget)) closeMenu(); });
+  document.addEventListener('click', e => { if (!headerBody.contains(e.target)) closeMenu(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { const open = dropdowns.find(x => x.getAttribute('aria-expanded') === 'true'); if (open) open.focus(); closeMenu(); } });
   window.matchMedia('(min-width:769px)').addEventListener('change', () => closeMenu());
 
   // Dialogs are native: focus is contained and Escape always returns to the opener.
