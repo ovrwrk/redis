@@ -10,7 +10,7 @@ const htmlPath = join(root, 'index.html');
 let html = readFileSync(htmlPath, 'utf8');
 const menus = JSON.parse(readFileSync(join(root, 'navigation.json'), 'utf8'));
 let menuIndex = 0;
-html = html.replace(/(<div class="nav-panel"[^>]*>)[\s\S]*?(<\/div>)/g, (_, start, end) => start + menus[menuIndex++].map(ui.navbarItem).join('') + end);
+html = html.replace(/(<div class="nav-panel"[^>]*>)[\s\S]*?(<\/div>)/g, (_, start, end) => start + menus[menuIndex].map(ui.navbarItem).join('') + ui.navbarExtra(menuIndex++) + end);
 if (menuIndex !== menus.length) throw new Error('Navigation panels and source groups differ');
 html = html.replace(/(src|href)="([^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g, (match, attribute, file) => {
   if (file.startsWith('http')) return match;

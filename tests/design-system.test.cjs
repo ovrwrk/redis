@@ -46,7 +46,7 @@ test('hover rules are restricted to desktop fine pointers and source active colo
  assert.ok(boundary>0);assert.ok(!states.slice(0,boundary).includes(':hover'));
  assert.ok(states.includes('translateY(calc(-1 * var(--base-spacer-0-5)))'));
  assert.ok(states.includes('.post-card:hover .post-title { color:var(--color-text-blue)'));
- assert.ok(states.includes('.button-dark:active'));assert.ok(states.includes('--color-primary-active-bg'));
+ assert.ok(states.includes('.button.button:active'));assert.ok(states.includes('--color-primary-active-bg'));
  assert.ok(states.includes('--color-check-checked-bg'));
 });
 

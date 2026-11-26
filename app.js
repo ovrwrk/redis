@@ -114,16 +114,6 @@
     showContent('Панель бизнеса и клиентский экран', `<div class="demo-grid">${data.features.slice(0, 3).map((item, i) => `<button type="button" data-demo-feature="${i}">${image(item.image, '', 500, 400)}${esc(item.title)}</button>`).join('')}</div>`);
     $$('[data-demo-feature]').forEach(button => button.addEventListener('click', () => showFeature(Number(button.dataset.demoFeature))));
   }));
-  $('#compare-open').addEventListener('click', () => {
-    const rows = [
-      ['Приложения', '1', 'До 3', 'До 5', 'До 20'],
-      ['Филиалы и сотрудники', '1 филиал, 1 сотрудник', '1 филиал, до 2 сотрудников', 'До 5 филиалов и 5 сотрудников', 'До 20 сотрудников, расширенные филиалы'],
-      ['Аналитика', 'Базовая', 'Базовая', 'Расширенная', 'Расширенная'],
-      ['Лояльность и бонусы', '—', '—', 'Да', 'Да'],
-      ['API + Webhooks', '—', '—', '—', 'Да']
-    ];
-    showContent('Сравнение тарифов', `<div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th>Возможности</th>${data.pricing.map(price => `<th>${esc(price.title)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map((cell, i) => `<${i ? 'td' : 'th'}>${esc(cell)}</${i ? 'td' : 'th'}>`).join('')}</tr>`).join('')}</tbody></table></div>`);
-  });
   $$('.documents-open').forEach(button => button.addEventListener('click', () => {
     showContent(button.textContent === 'Документы' ? 'Документы сервиса Редис' : button.textContent, '<ul class="document-list"><li>Политика конфиденциальности</li><li>Публичная оферта</li><li>Согласие на обработку персональных данных</li><li>Пользовательское соглашение</li><li>Реквизиты</li></ul>');
   }));
