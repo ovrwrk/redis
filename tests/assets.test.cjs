@@ -25,7 +25,7 @@ test('HTML and CSS do not request remotely hosted assets', () => {
   const cssAssets = [...css.matchAll(/url\(['"]?([^)'"\s]+)['"]?\)/g)].map(match => match[1]);
   for (const ref of [...htmlAssets, ...cssAssets]) {
     if (ref.startsWith('#') || /^(https:|mailto:|tel:)/.test(ref)) continue;
-    assert.ok(fs.statSync(path.join(root, decodeURI(ref))).size > 0, ref);
+    assert.ok(fs.statSync(path.join(root, decodeURI(ref.split('?')[0]))).size > 0, ref);
   }
   assert.ok(!/(?:src|rel="stylesheet"[^>]*href)="https?:/.test(html));
   assert.ok(!css.includes('fonts.googleapis.com'));
