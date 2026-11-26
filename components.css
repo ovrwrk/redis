@@ -165,7 +165,8 @@ input[readonly] { color:var(--color-input-text-readonly-color); }
 /* Fixed widget hit area; only the drawn cloud and CTA extend leftwards on hover. */
 .mascot-widget,.mascot-widget.is-hover { bottom:0; right:var(--base-spacer-1); width:170px; height:170px; }
 .widget-idle { right:0; bottom:0; }
-.widget-hover { right:-13px; bottom:-5px; pointer-events:none; }
+/* Hover PNGs have 16px below the opaque mascot (including a faint shadow). */
+.widget-hover { right:-13px; bottom:-16px; pointer-events:none; }
 .widget-cta { left:auto; right:198px; top:auto; bottom:61px; }
 .mascot-widget.is-hover::before { content:""; position:absolute; right:0; bottom:0; width:447px; height:286px; }
 .video-widget { left:var(--base-spacer-0-5); bottom:var(--base-spacer-0-5); width:110px; height:130px; padding:0; border:0; border-radius:var(--base-border-radius-1); box-shadow:none; justify-content:space-between; }
@@ -260,6 +261,7 @@ main>.faq-section { z-index:3; }
 main>.blog-section { z-index:2; }
 main>.cta-section { z-index:1; }
 .site-footer { position:relative; margin-top:var(--breakpoint-section-overlap-section); padding-top:var(--breakpoint-section-padding-section-y-bottom); }
+.site-footer>.container { padding-top:var(--base-spacer-1); }
 /* CTA already positions its copy with an inner footer inset: do not count the outer inset twice. */
 .cta-inner { padding-top:0; padding-bottom:0; }
 
